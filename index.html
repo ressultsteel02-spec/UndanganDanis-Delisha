@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>🎉 Ulang Tahun Danis & Delisha 🎂</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@500;700&display=swap');
+
+    body {
+      margin: 0;
+      padding: 0;
+      font-family: 'Nunito', sans-serif;
+      background: linear-gradient(to bottom, #8fd6ff, #b8ecff);
+      overflow-x: hidden;
+      text-align: center;
+      position: relative;
+    }
+
+    /* Pelangi */
+    .rainbow {
+      position: absolute;
+      top: -60px;
+      width: 100%;
+      height: 180px;
+      background: linear-gradient(to bottom, red, orange, yellow, green, blue, indigo, violet);
+      border-radius: 0 0 100% 100%;
+      opacity: 0.6;
+      animation: floatRainbow 4s ease-in-out infinite;
+    }
+
+    @keyframes floatRainbow {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(10px); }
+    }
+
+    h1 {
+      font-family: 'Fredoka One', cursive;
+      color: #ff5e7d;
+      font-size: 2.5em;
+      text-shadow: 2px 2px #fff;
+      margin-top: 100px;
+      animation: bounce 2s infinite;
+    }
+
+    h2 {
+      font-family: 'Fredoka One', cursive;
+      color: #ffc107;
+      font-size: 2em;
+      text-shadow: 2px 2px #fff;
+      margin: 5px 0 15px;
+    }
+
+    .invitation {
+      background: rgba(255, 255, 255, 0.8);
+      margin: 20px auto;
+      width: 90%;
+      max-width: 600px;
+      border-radius: 25px;
+      padding: 20px;
+      color: #0b6783;
+      font-size: 1.05em;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+      line-height: 1.6;
+      animation: fadeIn 2s ease;
+    }
+
+    .photo {
+      width: 80%;
+      max-width: 380px;
+      border-radius: 20px;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+      animation: float 3s ease-in-out infinite;
+      margin-top: 20px;
+      z-index: 2;
+    }
+
+    .btn {
+      background: linear-gradient(to right, #ff9a9e, #fad0c4);
+      color: #fff;
+      border: none;
+      padding: 12px 30px;
+      border-radius: 30px;
+      font-family: 'Fredoka One', cursive;
+      font-size: 1rem;
+      cursor: pointer;
+      margin-top: 20px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+      transition: transform 0.3s ease;
+    }
+
+    .btn:hover { transform: scale(1.05); }
+
+    .balloon {
+      position: absolute;
+      bottom: -100px;
+      width: 60px;
+      height: 80px;
+      border-radius: 50%;
+      opacity: 0.8;
+      animation: floatUp 10s linear infinite;
+      z-index: 1;
+    }
+
+    .b1 { left: 10%; background-color: #ffb6c1; animation-delay: 0s; }
+    .b2 { left: 30%; background-color: #ffe082; animation-delay: 3s; }
+    .b3 { left: 60%; background-color: #a5d6a7; animation-delay: 6s; }
+    .b4 { left: 80%; background-color: #81d4fa; animation-delay: 9s; }
+
+    @keyframes floatUp {
+      0% { transform: translateY(0) scale(1); opacity: 0.9; }
+      100% { transform: translateY(-110vh) scale(1.2); opacity: 0; }
+    }
+
+    @keyframes bounce {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-8px); }
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+
+    @media (max-width: 600px) {
+      h1 { font-size: 2em; margin-top: 80px; }
+      h2 { font-size: 1.5em; }
+      .photo { width: 90%; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="rainbow"></div>
+
+  <div class="balloon b1"></div>
+  <div class="balloon b2"></div>
+  <div class="balloon b3"></div>
+  <div class="balloon b4"></div>
+
+  <h1>Selamat Ulang Tahun 🎉</h1>
+  <h1>Danis & Delisha</h1>
+
+  <div class="invitation">
+    <p><b>Assalamu’alaikum Warahmatullahi Wabarakatuh</b></p>
+    <p>Hai teman-teman! 🎉<br>
+    Dengan penuh rasa syukur, kami mengundang teman-teman semua
+    untuk hadir di acara <b>ulang tahun Danis & Delisha</b> 💖</p>
+
+    <img src="image/coco2.png" alt="Danis & Delisha" class="photo">
+    <p>Yuk datang dan rayakan bersama kami di hari yang penuh kebahagiaan ini!<br>
+    Akan ada tawa, kue, balon warna-warni, dan banyak keseruan lainnya! 🥳</p>
+
+    <p>
+    📅 <b>Hari/Tanggal:</b> Sabtu, 25 Oktober 2025<br>
+    🕒 <b>Waktu:</b> 12.30 WIB – selesai<br>
+    📍 <b>Tempat:</b> Sebuai Timur
+    </p>
+
+    <p>Kehadiran dan doa dari teman-teman semua akan menjadi hadiah terindah bagi kami 💫</p>
+
+    <p><b>Wassalamu’alaikum Warahmatullahi Wabarakatuh</b> 🌸</p>
+  </div>
+
+  <button class="btn" onclick="playMusic()">🎂 Ditunggu yaa 🎶</button>
+
+  <!-- Musik -->
+  <audio id="bg-music" loop playsinline>
+    <source src="music/ulangtahun.mp3" type="audio/mpeg">
+  </audio>
+
+  <script>
+    const music = document.getElementById("bg-music");
+
+    // Coba autoplay begitu halaman dibuka
+    window.addEventListener("load", () => {
+      music.play().catch(() => {
+        // Kalau gagal autoplay, tunggu interaksi pertama pengguna
+        const resumeAudio = () => {
+          music.play();
+          document.removeEventListener("click", resumeAudio);
+          document.removeEventListener("touchstart", resumeAudio);
+        };
+        document.addEventListener("click", resumeAudio);
+        document.addEventListener("touchstart", resumeAudio);
+      });
+    });
+
+    function playMusic() {
+      music.play();
+      alert("Selamat datang di pesta ulang tahun Danis & Delisha! 🥳🎈");
+    }
+  </script>
+
+</body>
+</html>
